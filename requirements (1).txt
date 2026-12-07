@@ -1,0 +1,10 @@
+streamlit
+ultralytics
+opencv-python-headless
+numpy
+pillow
+torch
+torchvision
+transformers
+huggingface_hub
+mediapipe
